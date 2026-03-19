@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+insightify.egg-info/PKG-INFO
+insightify.egg-info/SOURCES.txt
+insightify.egg-info/dependency_links.txt
+insightify.egg-info/entry_points.txt
+insightify.egg-info/requires.txt
+insightify.egg-info/top_level.txt
+insightify/cli/main.py
+insightify/core/orchestrator.py
+insightify/data/loader.py
+insightify/insights/basic.py

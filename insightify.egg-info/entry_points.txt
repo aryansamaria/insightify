@@ -1,0 +1,2 @@
+[console_scripts]
+insightify = insightify.cli.main:app

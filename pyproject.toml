@@ -1,0 +1,10 @@
+[project]
+name = "insightify"
+version = "0.1.0"
+description = "CLI tool for generating insights from CSV files"
+dependencies = [
+    "polars",
+]
+
+[project.scripts]
+insightify = "insightify.cli.main:app"
